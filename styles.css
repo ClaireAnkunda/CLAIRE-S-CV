@@ -1,0 +1,254 @@
+/* styles.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: whitesmoke;
+    color: darkslategray;
+    line-height: 1.6;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Navigation Styles */
+.nav-container {
+    background-color: midnightblue;
+    padding: 15px 0;
+    border-radius: 5px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav-links {
+    text-align: center;
+}
+
+.nav-container a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+    transition: background-color 0.3s;
+}
+
+.nav-container a:hover {
+    background-color: darkslateblue;
+    border-radius: 3px;
+}
+
+/* Header Styles */
+.header-section {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.main-title {
+    color: midnightblue;
+    margin-bottom: 10px;
+}
+
+.contact-info {
+    color: slategray;
+    text-align: center;
+    margin: 5px 0;
+}
+
+/* Content Sections */
+.content-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+.section-title {
+    color: royalblue;
+    border-bottom: 2px solid royalblue;
+    padding-bottom: 8px;
+    margin: 25px 0 15px;
+}
+
+.subsection-title {
+    color: steelblue;
+    margin: 20px 0 10px;
+}
+
+/* Text Content */
+.text-content {
+    margin: 15px 0;
+    line-height: 1.7;
+}
+
+.highlight-text {
+    color: darkblue;
+    font-weight: bold;
+}
+
+/* Table Styles */
+.table-container {
+    overflow-x: auto;
+    margin: 15px 0;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+.table-header {
+    background-color: royalblue;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.table-cell {
+    padding: 12px;
+    border-bottom: 1px solid gainsboro;
+    vertical-align: top;
+}
+
+.table-row-even {
+    background-color: whitesmoke;
+}
+
+/* List Styles */
+.list-container {
+    padding-left: 20px;
+    margin: 10px 0;
+}
+
+.list-item {
+    margin-bottom: 8px;
+    list-style-type: disc;
+}
+
+.skills-list {
+    background-color: aliceblue;
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 4px solid royalblue;
+}
+
+/* Divider */
+.content-divider {
+    border: 0;
+    height: 1px;
+    background: gainsboro;
+    margin: 20px 0;
+}
+
+/* Gallery Styles */
+.gallery-section {
+    text-align: center;
+}
+
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.gallery-item {
+    border-radius: 5px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    object-fit: cover;
+}
+
+.gallery-item:hover {
+    transform: scale(1.02);
+}
+
+/* Footer Styles */
+.footer-section {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid gainsboro;
+    color: slategray;
+    font-size: 0.9em;
+}
+
+.footer-text {
+    color: slategray;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .mobile-container {
+        padding: 10px;
+    }
+    
+    .nav-links a {
+        display: block;
+        text-align: center;
+        margin: 5px 0;
+    }
+    
+    .responsive-table {
+        font-size: 0.9em;
+    }
+    
+    .table-header, 
+    .table-cell {
+        padding: 8px;
+    }
+    
+    .gallery-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .gallery-item {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+}
+
+/* Additional Utility Classes */
+.text-center {
+    text-align: center;
+}
+
+.text-left {
+    text-align: left;
+}
+
+.margin-top {
+    margin-top: 20px;
+}
+
+.margin-bottom {
+    margin-bottom: 20px;
+}
+
+.padding-medium {
+    padding: 15px;
+}
+
+.border-radius {
+    border-radius: 5px;
+}
+
+.shadow-light {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.background-light {
+    background-color: whitesmoke;
+}
+
+.background-white {
+    background-color: white;
+}
